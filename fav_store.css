@@ -1,0 +1,49 @@
+
+.back {
+    height: 40vh;
+    width: 100vw;
+    background-color: #894bca;
+}
+
+.img-1 {
+    height: 40vh;
+    width: 60vw;
+    padding: 6px;
+}
+
+.heading {
+    color: white;
+    font-size: 36px;
+    padding: 10px;
+    font-family: Bree Serif;
+}
+
+.the-card {
+    background-color: white;
+    height: 60vh;
+    width: 100vw;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.heading-2 {
+    color: #f780c3;
+    font-size: 16px;
+    padding: 20px;
+    font-weight: bold;
+}
+
+.img-2 {
+    height: 15vh;
+    width: 19vw;
+    padding: 9px;
+    margin: 5px;
+}
+
+.the-head {
+    font-size: 20px;
+}
+
+.the-head-2 {
+    font-size: 14px;
+}
